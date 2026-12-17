@@ -1109,7 +1109,7 @@ export const createLabDeskReducer = ({ drawTools, moveWheel, updateView, shakeFu
 
                 if (tube.id === "water-tube") {
 
-                    if (state.validerProtocolManip && cuvetteOrWorkTubeContent.water) {
+                    if (tf.isInNiveau([3]) && state.validerProtocolManip && cuvetteOrWorkTubeContent.water) {
                         return returnErrorDialog(
                             state,
                             `Vous ne pouvez pipetter deux fois la même solution`
