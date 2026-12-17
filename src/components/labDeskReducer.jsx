@@ -661,7 +661,7 @@ export const createLabDeskReducer = ({ drawTools, moveWheel, updateView, shakeFu
                 }
 
                 if (!cuvette.args.isShaken && state.validerProtocolManip) {
-                    return returnErrorDialog(state, `Le contenu de la cuvette doit être agitée avant de faire la lecture.`)
+                    return returnErrorDialog(state, `Le contenu de la cuvette doit être agité avant de faire la lecture.`)
                 }
 
                 const spectro = tf.getSpectrometer()
